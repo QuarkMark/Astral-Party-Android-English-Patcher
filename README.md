@@ -8,6 +8,7 @@ An unofficial English localization tool for the Japanese Android edition of Astr
 
 This patcher is developed with AI assistance from OpenAI’s ChatGPT for code, debugging, tests and documentation. The English text comes primarily from the game’s official localization.
 
+
 ## Quick start
 
 1. Install the Japanese game, finish downloading its resources and close it after your match.
@@ -15,6 +16,7 @@ This patcher is developed with AI assistance from OpenAI’s ChatGPT for code, d
 3. Select **Apply English** and wait for verification. Keep the app open until both writes finish.
 4. Select **Launch Game**. Use **Restore Japanese** to undo the patch before clearing app data or changing signing keys.
 
+Astral EN processes game resources locally on your device. It does not include analytics, advertisements, or developer-operated backend services. Internet access is used to retrieve game resources from Astral Party's official resource servers. The application does not intentionally collect or transmit personal information to its developers.
 ## Compatibility and recovery
 
 
