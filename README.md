@@ -6,7 +6,7 @@ An unofficial English localization tool for the Japanese Android edition of Astr
 
 ## Development disclosure
 
-QuarkMark developed this patcher with AI assistance from OpenAI’s ChatGPT for code, debugging, tests and documentation. The English text comes primarily from the game’s official localization. The patcher also supplies “List” for missing labels.
+This patcher is developed with AI assistance from OpenAI’s ChatGPT for code, debugging, tests and documentation. The English text comes primarily from the game’s official localization.
 
 ## Quick start
 
@@ -15,21 +15,14 @@ QuarkMark developed this patcher with AI assistance from OpenAI’s ChatGPT for 
 3. Select **Apply English** and wait for verification. Keep the app open until both writes finish.
 4. Select **Launch Game**. Use **Restore Japanese** to undo the patch before clearing app data or changing signing keys.
 
-## Changes in 0.1.4
-
-- Launch the Japanese game directly from the patcher.
-- Follow the current processing stage with a progress bar. Progress is weighted by stage, not bytes downloaded.
-- Scan for installed game updates and changes to the two translation bundles. The first scan establishes a baseline. Scan after game updates. No background polling, automatic writes or APK self-updates.
-- View attribution and dependency license texts under **Credits & licenses**.
-
 ## Compatibility and recovery
 
 
-Unofficial personal test build for the Japanese game com.feimo.astralpartyjpn, Android 11+ primary user, Shizuku. No game assets or signing credentials included. Keep the original manual patch ZIP as an independent recovery copy.
+Unofficial personal test build for the Japanese game com.feimo.astralpartyjpn (Astral Party), Android 11+ primary user, Shizuku. No game assets or signing credentials included. Keep the original manual patch ZIP as an independent recovery copy.
 
 Finish downloading the game, leave any active match and close the game. Start Shizuku and tap Connect & scan. Grant access only if you trust this build. Scan reads local files. Apply English and Restore Japanese both ask before closing the game and writing. Apply on a recognized manual 3.3.0 installation prepares local backups without changing the installed patch. Restore can also recover that exact manual version with an internet connection. For app-installed patches the backup is local. Never clear app data or uninstall while relying on it.
 
-The app checks on demand. It uses the highest local catalog version and the matching cached files. It queries selist.feimogames.com over HTTPS on port 7878 and downloads matching resources from seresjp.feimogames.com. No game files or account credentials are uploaded. No reboot receiver or unattended updates. New resource IDs, incompatible server responses, differing local cache compression or format changes can interrupt generation. Do not use with other mods. Version 0.1.4 opens both existing files before writing in place, verifies the results and attempts rollback on errors. Do not interrupt the write. If direct installation fails, Save ZIP exports the selected pair to Downloads. A process kill between them may leave a mixed state. Scan and restore before launching if interrupted. If unavailable, use the exact matching Original folder from your manual ZIP. Game policy is unverified.
+The app checks on demand. It uses the highest local catalog version and the matching cached files. It queries selist.feimogames.com over HTTPS on port 7878 and downloads matching resources from seresjp.feimogames.com. No game files or account credentials are uploaded. No reboot receiver or unattended updates. New resource IDs, incompatible server responses, differing local cache compression or format changes can interrupt generation. Do not use with other mods. Version 0.1.4 opens both existing files before writing in place, verifies the results and attempts rollback on errors. Do not interrupt the write. If direct installation fails, Save ZIP exports the selected pair to Downloads. A process kill between them may leave a mixed state. Scan and restore before launching if interrupted. If unavailable, use the exact matching Original folder from your manual ZIP.
 
 ## Build
 
@@ -41,9 +34,6 @@ Optional bash test.sh uses your own 3.3.0 files. Place the Android catalog at up
 
 Run `bash check.sh` after setup to test update detection without any game files.
 
-## Publishing builds
-
-Upload the extracted source tree to GitHub. Keep the generated out/ directory private and securely back up your own signing credentials for future releases. Publish signed APKs separately under Releases. This source archive does not contain the private key used for development APKs. A self-signed build with a new key cannot update those builds in place.
 
 ## Credits and licensing
 
