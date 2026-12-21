@@ -1,0 +1,15 @@
+/deps/
+/out/
+/upload/
+*.apk
+*.idsig
+*.jks
+*.keystore
+*.p12
+*.pem
+*.zip
+*.bundle
+.env*
+local.properties
+.idea/
+.gradle/
